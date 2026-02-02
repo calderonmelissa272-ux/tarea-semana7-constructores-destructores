@@ -1,0 +1,5 @@
+== Se inició un nuevo registro ==
+[EVENTO] El programa inició correctamente.
+[EVENTO] Se está ejecutando una acción del sistema.
+[EVENTO] Se registró información importante.
+== Registro finalizado manualmente ==
